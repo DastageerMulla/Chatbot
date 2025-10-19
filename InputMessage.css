@@ -1,0 +1,22 @@
+input{
+    width: 650px;
+    height: 30px;
+    font-size: large;
+    color: black;
+    border-radius: 15px;
+    padding: 10px 15px;
+    border: 2px solid rgba(66, 4, 4, 0.603);
+    margin-left: 300px;
+    margin-top: 40px;
+}
+
+button{
+    margin-left: 15px;
+    border-radius: 15px;
+    padding: 10px 15px;
+    height: 53px;
+    width: 90px;
+    background-color: rgb(6, 167, 6);
+    color: lightcyan;
+    font-size: larger;
+}

@@ -1,0 +1,61 @@
+/* ChatMessage.css */
+
+/* Common wrapper */
+.message-wrapper {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  margin: 10px 300px;
+  box-sizing: border-box;
+}
+
+/* Avatar for both */
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Common bubble */
+.message-bubble {
+  max-width: 60%;
+  padding: 10px 15px;
+  border-radius: 15px;
+  font-size: 15px;
+  line-height: 1.4;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== ROBOT (LEFT SIDE) ===== */
+.message-wrapper.robot {
+  justify-content: flex-start;
+}
+
+.message-wrapper.robot .avatar {
+  margin-right: 10px;
+}
+
+.message-bubble.robot {
+  background-color: #aaa2a2;
+  color: #000;
+  border-top-left-radius: 0;
+}
+
+/* ===== USER (RIGHT SIDE) ===== */
+.message-wrapper.user {
+  justify-content: flex-end;
+ 
+}
+
+.message-wrapper.user .avatar {
+  margin-left: 10px;
+  margin-right: 820px;
+   
+}
+
+.message-bubble.user {
+  background-color: #e0f8ea;
+  color: #000;
+  border-top-right-radius: 0;
+}
